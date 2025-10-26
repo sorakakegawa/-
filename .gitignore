@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build output
+build/
+dist/
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Env files
+.env.local
+.env.development
+.env.production
+
+# Local backups
+build_backup_*/
+Clothing Design Editor App_backup_*/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
